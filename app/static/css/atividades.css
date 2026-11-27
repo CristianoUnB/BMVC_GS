@@ -1,0 +1,70 @@
+/* atividades.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.caixa {
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 800px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+h1 { margin: 0; color: #1e3a5f; }
+h2 { color: #1e3a5f; }
+
+.turma { font-weight: bold; color: #777; }
+
+nav a { margin: 0 10px; color: #1e3a5f; font-weight: bold; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th, td { padding: 8px; border-bottom: 1px solid #ddd; }
+th { background-color: #1e3a5f; color: white; }
+
+button, .botao {
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 8px 14px;
+    font-size: 0.95em;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .botao:hover { background-color: #2f5a94; }
+
+.perigo { background-color: #b02a2a; }
+.perigo:hover { background-color: #d03a3a; }
+.verde { background-color: #1d7a3a; }
+.verde:hover { background-color: #27a04c; }
+.cinza { background-color: #777; }
+.pequeno { padding: 4px 9px; font-size: 0.85em; }
+
+input, select {
+    padding: 8px;
+    margin: 5px;
+    font-size: 1em;
+}
+
+form { display: inline; }
+
+.mensagem { color: #1d7a3a; font-weight: bold; }
+.erro { color: #b02a2a; font-weight: bold; }
+.pendente { color: #b07a00; font-weight: bold; }
+.atrasada { color: #b02a2a; font-weight: bold; }
+.concluida { color: #1d7a3a; font-weight: bold; }

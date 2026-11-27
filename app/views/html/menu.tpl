@@ -17,6 +17,7 @@
             lançar notas e ver o relatório da turma.
         </p>
         <p class="turma">Turma 8º A - Professor Carlos Souza (Matemática)</p>
+        <p><a href="/atividades">Atividades da turma (CRUD)</a></p>
     </div>
 
     <div class="caixa">

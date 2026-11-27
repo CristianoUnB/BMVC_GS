@@ -27,6 +27,34 @@ def helper(info= None):
 def menu():
     return ctl.render('menu')
 
+@app.route('/atividades')
+def atividades():
+    return ctl.render('atividades')
+
+@app.route('/atividades/nova')
+def nova_atividade():
+    return ctl.render('nova_atividade')
+
+@app.route('/atividades/nova', method='POST')
+def cadastrar_atividade():
+    return ctl.cadastrar_atividade()
+
+@app.route('/atividades/<id:int>/editar')
+def editar_atividade(id):
+    return ctl.render('editar_atividade', id)
+
+@app.route('/atividades/<id:int>/editar', method='POST')
+def salvar_edicao(id):
+    return ctl.salvar_edicao(id)
+
+@app.route('/atividades/<id:int>/alternar', method='POST')
+def alternar_atividade(id):
+    return ctl.alternar_atividade(id)
+
+@app.route('/atividades/<id:int>/excluir', method='POST')
+def excluir_atividade(id):
+    return ctl.excluir_atividade(id)
+
 
 
 #-----------------------------------------------------------------------------
